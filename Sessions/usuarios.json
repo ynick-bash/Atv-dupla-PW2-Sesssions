@@ -1,0 +1,20 @@
+[
+    {
+        "usuario": "nicollas",
+        "senha": "123",
+        "preferencia": "videos",
+        "area": "web"
+    },
+    {
+        "usuario": "11",
+        "senha": "1234",
+        "preferencia": "videos",
+        "area": "web"
+    },
+    {
+        "usuario": "nicollas",
+        "senha": "1234",
+        "preferencia": "videos",
+        "area": "web"
+    }
+]
